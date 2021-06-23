@@ -1,1 +1,1 @@
-[![Link to English Documentation](https://iwasakishuto.github.io/Form-Auto-Fill-In/images/header.png)](https://iwasakishuto.github.io/Form-Auto-Fill-In/index.html)
+[![Link to English Documentation](https://iwasakishuto.github.io/Form-Auto-Fill-In/images/site/header.png)](https://iwasakishuto.github.io/Form-Auto-Fill-In/index.html)
