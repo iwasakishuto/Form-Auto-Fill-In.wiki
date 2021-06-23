@@ -1,6 +1,6 @@
 - 各フォームの説明ページ
     - UTokyo Health Management Report Form
-        - [日本語]()
+        - [日本語](https://github.com/iwasakishuto/Form-Auto-Fill-In/wiki/%5B%E4%BD%BF%E3%81%84%E6%96%B9%5D-%E6%9D%B1%E5%A4%A7-%E5%81%A5%E5%BA%B7%E7%AE%A1%E7%90%86%E5%A0%B1%E5%91%8A%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0)
         - [English](https://iwasakishuto.github.io/Form-Auto-Fill-In/UTokyo_Health_Management_Report_Form.html)
 - 作者のSNSリンク
     - [![twitter badge](https://img.shields.io/badge/twitter-@cabernet___rock-1da1f2?style=flat-radius&logo=twitter)](https://twitter.com/cabernet_rock)
